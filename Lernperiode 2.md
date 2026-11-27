@@ -42,7 +42,7 @@ aber bisschen unruhig, da es kurz vor der Nachmittagpause war
 ### Lernatelier-27.11.2026
 1. Noten: Keine neue Noten
 2. Generelle Ziele:
-[] Ruhig arbeiten
-[] Die Präsentation für mein Projekt fertigmachen
-[] PAP für mein Projekt akktualisieren
+3. [] Ruhig arbeiten
+4. [] Die Präsentation für mein Projekt fertigmachen
+5. [] PAP für mein Projekt akktualisieren
 6. Reflexion:
