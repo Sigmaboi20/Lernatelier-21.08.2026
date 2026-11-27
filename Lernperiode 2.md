@@ -45,4 +45,4 @@ aber bisschen unruhig, da es kurz vor der Nachmittagpause war
 [] Ruhig arbeiten
 [] Die Präsentation für mein Projekt fertigmachen
 [] PAP für mein Projekt akktualisieren
-6. Reflexion: 
+6. Reflexion:
