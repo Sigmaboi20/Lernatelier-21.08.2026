@@ -38,3 +38,11 @@ aber bisschen unruhig, da es kurz vor der Nachmittagpause war
 [X] Ruhig arbeiten
 [X] Mein Wissen in C-sharp erweitern und Fehler verbesseren
 6. Reflexion: Ich habe heute gut gearbeitet, weil ich habe nicht viel geredet und ich habe meine Ziele erreicht
+
+### Lernatelier-27.11.2026
+1. Noten: Keine neue Noten
+2. Generelle Ziele:
+[] Ruhig arbeiten
+[] Die Präsentation für mein Projekt fertigmachen
+[] PAP für mein Projekt akktualisieren
+6. Reflexion: 
