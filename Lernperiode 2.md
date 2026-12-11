@@ -50,7 +50,6 @@ aber bisschen unruhig, da es kurz vor der Nachmittagpause war
 ### Lernatelier-11.12.2026
 1. Noten: Keine neue Noten
 2. Generelle Ziele:
-3. [] Ruhig arbeiten
-4. [] OBA für Dienstag  fertig machen
-5. []  
-6. Reflexion: Ich habe eigentlich die ganze Zeit leise gearbeitet, ausser am Schluss. Die Präsentation ist noch nicht fertig aber fast. Die mache ich mit meinen Teamkollegen fertig bis Montag. Die PAP wurde akktualisisert
+3. [X] Ruhig arbeiten
+4. [X] OBA für Dienstag  fertig machen
+5. Reflexion: Ich wurde mit OBA fertig und hab ruhig gearbeitet.
